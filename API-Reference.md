@@ -1,10 +1,12 @@
 # Structs
 ## Song struct
-the following is an example struct for the song "Darude - Sandstorm" <https://www.youtube.com/watch?v=y6120QOlsfU>
+the following is an example struct for the song ["Darude - Sandstorm"](https://www.youtube.com/watch?v=y6120QOlsfU)
 ```json
 {
-    "title":   "Video Title",
-    "id": 
+    "title":     "Darude - Sandstorm",
+    "id":        "y6120QOlsfU",
+    "thumbnail": "https://i.ytimg.com/vi/y6120QOlsfU/hqdefault.jpg",
+    "duration":  "PT3M53S"
 }
 ```
 
