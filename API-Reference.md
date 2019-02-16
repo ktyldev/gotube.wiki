@@ -77,3 +77,25 @@ method: `GET`
 
 responses:
 * `200`: returns a stream of the song with the requested youtube id in the vorbis (ogg) format.
+
+## Queries
+### Search
+
+route: `/search`
+
+method: `POST`
+
+post data:
+* ``
+
+responses:
+* `200`: a list of song structs relating to the search query.
+
+### Info
+
+route: `/info/{id}`
+
+method: `GET`
+
+responses:
+* `200`: a single song struct relating to the provided youtube id.
