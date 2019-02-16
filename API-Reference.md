@@ -31,3 +31,5 @@ post data:
 
 responses:
 * `200`: the item has successfully been added to the queue and is ready for playback.
+* `400`: either the id provided is not a valid youtube id or the position is outside the possible range. 
+* `500`: an error occurred adding the video to the queue. the body will contain a human-readable error message.
