@@ -1,3 +1,13 @@
+# Structs
+## Song struct
+the following is an example struct for the song "Darude - Sandstorm" <https://www.youtube.com/watch?v=y6120QOlsfU>
+```json
+{
+    "title":   "Video Title",
+    "id": 
+}
+```
+
 # API Reference
 ## Util
 ### Ping
