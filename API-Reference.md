@@ -9,7 +9,7 @@ Responses:
 
 ### Version
 Resource:
-* `/version
+* `/version (GET)`
 
 Responses:
-* `200`: returns "gotube/{version}".
+* `200`: returns `"gotube/{version}"`.
