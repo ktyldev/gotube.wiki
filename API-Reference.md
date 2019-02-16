@@ -79,7 +79,7 @@ route: `/queue`
 method: `GET`
 
 responses:
-* `200`: returns a json array containing all songs in the current queue.
+* `200`: returns a json array containing song structs for all songs in the current queue.
 
 ### Stream
 
