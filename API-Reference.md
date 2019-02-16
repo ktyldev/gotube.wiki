@@ -33,3 +33,47 @@ responses:
 * `200`: the item has successfully been added to the queue and is ready for playback.
 * `400`: either the id provided is not a valid youtube id or the position is outside the possible range. 
 * `500`: an error occurred adding the video to the queue. the body will contain a human-readable error message.
+
+### Remove
+
+route: `/remove`
+
+method: `POST`
+
+post data:
+* `index`: the index in the queue of the item to remove.
+
+responses:
+* `200`: the item was successfully removed from the queue.
+* `400`: the provided index wasn't a valid queue index.
+
+
+### Clear
+
+route: `/clear`
+
+method: `POST`
+
+post data:
+* n/a
+
+responses:
+* `200`: the queue was successfully cleared.
+
+### Queue
+
+route: `/queue`
+
+method: `GET`
+
+responses:
+* `200`: returns a json array containing all songs in the current queue.
+
+### Stream
+
+route: `/stream/{id}`
+
+method: `GET`
+
+responses:
+* `200`: returns a stream of the song with the requested youtube id in the vorbis (ogg) format.
