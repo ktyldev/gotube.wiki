@@ -103,6 +103,7 @@ post data:
 
 responses:
 * `200`: a list of song structs relating to the search query.
+* `500`: couldn't serialize results correctly.
 
 ### Info
 
