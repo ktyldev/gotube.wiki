@@ -98,4 +98,6 @@ route: `/info/{id}`
 method: `GET`
 
 responses:
-* `200`: a single song struct relating to the provided youtube id.
+* `200`: body contains a single song struct relating to the provided youtube id.
+* `400`: the provided id is not a valid youtube id.
+* `500`: couldn't get any info about the video with the provided id.
