@@ -13,3 +13,14 @@ Resource:
 
 Responses:
 * `200`: returns `"gotube/{version}"`.
+
+## Queue Management
+### Add
+
+route: `/add`
+
+type: `POST`
+
+post data:
+* `id`: id of the video to add to the queue.
+* `position`: position in the queue to add the video to. `-1` appends the video to the end of the queue.
