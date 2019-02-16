@@ -98,7 +98,8 @@ route: `/search`
 method: `POST`
 
 post data:
-* ``
+* `query`: the keywords to search for.
+* `maxResults`: the maximum amount of results to return.
 
 responses:
 * `200`: a list of song structs relating to the search query.
