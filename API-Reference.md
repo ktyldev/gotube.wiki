@@ -39,12 +39,26 @@ method: `POST`
 
 post data:
 * `id`: id of the video to add to the queue.
-* `position`: position in the queue to add the video to. `-1` appends the video to the end of the queue.
+* `index`: position in the queue to add the video to. `-1` appends the video to the end of the queue.
 
 responses:
 * `200`: the item has successfully been added to the queue and is ready for playback.
 * `400`: either the id provided is not a valid youtube id or the position is outside the possible range. 
 * `500`: an error occurred adding the video to the queue. the body will contain a human-readable error message.
+
+### Move
+
+route: `/move`
+
+method: `POST`
+
+post data:
+* `oldIndex`: the index in the queue of the item to move.
+* `newIndex`: the index to move the item to.
+
+responses:
+* `200`: the item was successfully moved.
+* `400`: at least of the indices wasn't a valid queue index.
 
 ### Remove
 
